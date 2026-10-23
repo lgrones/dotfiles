@@ -7,7 +7,7 @@ hl.monitor({
 })
 
 hl.monitor({
-    output   = "desc:ASUSTek COMPUTER INC XG27ACS T3LMTF017757",
+    output   = "desc:ASUSTek COMPUTER INC XG27ACSR W4LMTF208588",
     mode     = "2560x1440@180",
     position = "0x0",
     scale    = 1,

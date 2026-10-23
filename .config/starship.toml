@@ -10,3 +10,6 @@ style = "bold magenta"
 [directory]
 truncation_length = 4
 style = "bold blue"
+
+[gcloud]
+disabled = true

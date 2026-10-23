@@ -22,6 +22,7 @@ hl.window_rule({ match = { float = true, xwayland = false }, center = true })
 hl.window_rule({ match = { class = "zen" },              opaque = true })
 hl.window_rule({ match = { class = "jetbrains-rider" },  opaque = true })
 hl.window_rule({ match = { class = "code" },             opaque = true })
+hl.window_rule({ match = { class = "^GT: New Horizons.+" },opaque = true })
 
 -- Vesktop opens a short-lived splash window first. The splash closing empties
 -- special:discord, which destroys it, so the real window would land on the

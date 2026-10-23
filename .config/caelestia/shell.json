@@ -69,11 +69,13 @@
         }
     },
     "dashboard": {
+        "dragThreshold": 50,
         "performance": {
             "showBattery": false
         },
         "showDashboard": true,
         "showMedia": true,
+        "showOnHover": true,
         "showWeather": true
     },
     "general": {
@@ -85,11 +87,7 @@
         "idle": {
             "timeouts": [
                 {
-                    "idleAction": "lock",
-                    "respectInhibitors": true,
-                    "timeout": 180
-                },
-                {
+                    "enabled": false,
                     "idleAction": "dpms off",
                     "respectInhibitors": true,
                     "returnAction": "dpms on",
@@ -200,6 +198,7 @@
             "keepAwake": false,
             "recorder": false
         },
+        "enabled": false,
         "quickToggles": [
             {
                 "enabled": false,
