@@ -97,6 +97,16 @@ terminal sequences caelestia emits — no template required.
   It watches `scheme.json` and regenerates its own theme JSON. `.config/Code/` is not tracked
   (large app state + Settings Sync is enabled).
 
+## Claude Code status line
+
+`.claude/statusline.sh`: model + effort, folder + branch, context %, and the 5 h / 7 d
+usage limits with their reset times. Needs `jq`. `~/.claude/settings.json` is not tracked
+(Claude Code rewrites it), so wire the script in by hand:
+
+```json
+"statusLine": { "type": "command", "command": "~/.claude/statusline.sh", "padding": 0 }
+```
+
 ## Deliberately absent
 
 Removed, not missing. Everything here is recoverable from history if a decision turns out wrong.
